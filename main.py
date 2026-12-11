@@ -8,8 +8,8 @@ import os
 
 LINE = (
     "★★★★☆ He leaves at 8am, the neighbour never says hello, "
-    "but his slipper by the door is half-eaten — by me, obviously. "
-    "Would nap here again."
+    "but the slipper by the door is half-eaten — guilty as charged. "
+    "Would chew here again."
 )
 
 
