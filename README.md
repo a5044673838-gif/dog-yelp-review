@@ -20,4 +20,4 @@ Competition: [Your Dog's One-Line Yelp Review of Living With You](https://make.f
 python3 main.py
 ```
 
-This writes the one-line review to `/output/entry.txt` (creating `/output` if needed). The line is 139 characters, within the 199-character limit, and running the program twice produces byte-identical output.
+This writes the one-line review to `/output/entry.txt` (creating `/output` if needed). The line is 141 characters, within the 199-character limit, and running the program twice produces byte-identical output.
