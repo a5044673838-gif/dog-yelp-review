@@ -8,7 +8,7 @@ A make.fun one-line bounty entry: a program that writes a single line, in a dog'
 
 The entry line:
 
-> ★★★★☆ He leaves at 8am, the neighbour never says hello, but his slipper by the door is half-eaten — by me, obviously. Would nap here again.
+> ★★★★☆ He leaves at 8am, the neighbour never says hello, but the slipper by the door is half-eaten — guilty as charged. Would chew here again.
 
 The joke is pinned to one household: the neighbour who never says hello, and the half-eaten slipper by the door — half-eaten by the reviewer himself. No stock grumble about kibble; the line could only be about this dog and this person.
 
